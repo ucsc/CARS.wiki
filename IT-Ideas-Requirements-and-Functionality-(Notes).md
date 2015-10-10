@@ -21,9 +21,9 @@ Notifications of decisions go out to submitters and their self-identified superv
 
 (Email notification triggers and recipients are not clear yet.)
 
-## Roles ## 
- 
-IT User
+## Roles
+
+ITS User
 SMT User
 Admin/Developer
 
