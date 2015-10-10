@@ -23,8 +23,8 @@ Notifications of decisions go out to submitters and their self-identified superv
 
 ## Roles
 
-ITS User
-SMT User
+ITS User  
+SMT User  
 Admin/Developer
 
 ## Primary Data Elements ##
