@@ -1,3 +1,6 @@
+[FYI: I've moved this to a google doc](https://docs.google.com/document/d/1Dj5kNXyrY_k96thUvFQHnv469rfj8UFlV9xkukAG1YA/edit)
+
+
 IT Ideas has been identified as a potential model for some review functions. This page tracks information gathered about its functionality and purpose.
 
 ***** WORK IN PROGRESS - nothing here is confirmed as to accuracy. *****
